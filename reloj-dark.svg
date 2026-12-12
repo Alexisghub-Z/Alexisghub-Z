@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="380" viewBox="0 0 400 380" role="img" aria-label="Reloj de actividad: 251 commits, hora pico 22:00, 28% entre las 20:00 y las 03:00">
+  <g>
+    <circle cx="200" cy="148" r="116" fill="rgba(134,136,192,0.09)"/>
+    <circle cx="200" cy="148" r="116" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+    <circle cx="200" cy="148" r="36" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+    <path d="M200.0,112.0 L200.0,103.9 A44.1,44.1 0 0 1 210.2,105.1 L208.3,113.0 A36,36 0 0 0 200.0,112.0 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.42" dur="0.5s" begin="0.00s" fill="freeze"/>
+    </path>
+    <path d="M209.3,113.2 L210.0,110.6 A38.7,38.7 0 0 1 218.4,113.9 L217.1,116.3 A36,36 0 0 0 209.3,113.2 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.37" dur="0.5s" begin="0.04s" fill="freeze"/>
+    </path>
+    <path d="M218.0,116.8 L218.0,116.8 A36.0,36.0 0 0 1 224.7,121.8 L224.7,121.8 A36,36 0 0 0 218.0,116.8 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.35" dur="0.5s" begin="0.09s" fill="freeze"/>
+    </path>
+    <path d="M225.5,122.5 L225.5,122.5 A36.0,36.0 0 0 1 230.7,129.1 L230.7,129.1 A36,36 0 0 0 225.5,122.5 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.35" dur="0.5s" begin="0.14s" fill="freeze"/>
+    </path>
+    <path d="M231.2,130.0 L231.2,130.0 A36.0,36.0 0 0 1 234.5,137.7 L234.5,137.7 A36,36 0 0 0 231.2,130.0 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.35" dur="0.5s" begin="0.18s" fill="freeze"/>
+    </path>
+    <path d="M234.8,138.7 L234.8,138.7 A36.0,36.0 0 0 1 236.0,147.0 L236.0,147.0 A36,36 0 0 0 234.8,138.7 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.35" dur="0.5s" begin="0.22s" fill="freeze"/>
+    </path>
+    <path d="M236.0,148.0 L238.7,148.0 A38.7,38.7 0 0 1 237.7,157.0 L235.0,156.3 A36,36 0 0 0 236.0,148.0 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.37" dur="0.5s" begin="0.27s" fill="freeze"/>
+    </path>
+    <path d="M234.8,157.3 L237.4,158.0 A38.7,38.7 0 0 1 234.1,166.4 L231.7,165.1 A36,36 0 0 0 234.8,157.3 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.37" dur="0.5s" begin="0.32s" fill="freeze"/>
+    </path>
+    <path d="M231.2,166.0 L238.2,170.1 A44.1,44.1 0 0 1 232.1,178.3 L226.2,172.7 A36,36 0 0 0 231.2,166.0 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.42" dur="0.5s" begin="0.36s" fill="freeze"/>
+    </path>
+    <path d="M225.5,173.5 L258.1,206.1 A82.1,82.1 0 0 1 243.0,218.0 L218.9,178.7 A36,36 0 0 0 225.5,173.5 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.74" dur="0.5s" begin="0.40s" fill="freeze"/>
+    </path>
+    <path d="M218.0,179.2 L250.6,235.6 A101.1,101.1 0 0 1 228.9,244.9 L210.3,182.5 A36,36 0 0 0 218.0,179.2 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.91" dur="0.5s" begin="0.45s" fill="freeze"/>
+    </path>
+    <path d="M209.3,182.8 L214.9,203.7 A57.7,57.7 0 0 1 201.6,205.7 L201.0,184.0 A36,36 0 0 0 209.3,182.8 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.54" dur="0.5s" begin="0.49s" fill="freeze"/>
+    </path>
+    <path d="M200.0,184.0 L200.0,238.3 A90.3,90.3 0 0 1 179.1,235.8 L191.7,183.0 A36,36 0 0 0 200.0,184.0 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.81" dur="0.5s" begin="0.54s" fill="freeze"/>
+    </path>
+    <path d="M190.7,182.8 L175.2,240.5 A95.7,95.7 0 0 1 154.5,232.2 L182.9,179.7 A36,36 0 0 0 190.7,182.8 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.86" dur="0.5s" begin="0.58s" fill="freeze"/>
+    </path>
+    <path d="M182.0,179.2 L158.9,219.1 A82.1,82.1 0 0 1 143.6,207.7 L175.3,174.2 A36,36 0 0 0 182.0,179.2 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.74" dur="0.5s" begin="0.63s" fill="freeze"/>
+    </path>
+    <path d="M174.5,173.5 L122.7,225.3 A109.3,109.3 0 0 1 106.9,205.3 L169.3,166.9 A36,36 0 0 0 174.5,173.5 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.98" dur="0.5s" begin="0.67s" fill="freeze"/>
+    </path>
+    <path d="M168.8,166.0 L143.0,180.9 A65.9,65.9 0 0 1 136.9,166.8 L165.5,158.3 A36,36 0 0 0 168.8,166.0 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.61" dur="0.5s" begin="0.72s" fill="freeze"/>
+    </path>
+    <path d="M165.2,157.3 L139.0,164.3 A63.1,63.1 0 0 1 136.9,149.8 L164.0,149.0 A36,36 0 0 0 165.2,157.3 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.58" dur="0.5s" begin="0.77s" fill="freeze"/>
+    </path>
+    <path d="M164.0,148.0 L150.4,148.0 A49.6,49.6 0 0 1 151.8,136.5 L165.0,139.7 A36,36 0 0 0 164.0,148.0 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.47" dur="0.5s" begin="0.81s" fill="freeze"/>
+    </path>
+    <path d="M165.2,138.7 L128.5,128.8 A74.0,74.0 0 0 1 134.9,112.8 L168.3,130.9 A36,36 0 0 0 165.2,138.7 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.68" dur="0.5s" begin="0.85s" fill="freeze"/>
+    </path>
+    <path d="M168.8,130.0 L150.0,119.1 A57.7,57.7 0 0 1 158.1,108.3 L173.8,123.3 A36,36 0 0 0 168.8,130.0 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.54" dur="0.5s" begin="0.90s" fill="freeze"/>
+    </path>
+    <path d="M174.5,122.5 L145.8,93.8 A76.7,76.7 0 0 1 159.8,82.7 L181.1,117.3 A36,36 0 0 0 174.5,122.5 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.70" dur="0.5s" begin="0.94s" fill="freeze"/>
+    </path>
+    <path d="M182.0,116.8 L144.0,51.0 A112.0,112.0 0 0 1 168.0,40.7 L189.7,113.5 A36,36 0 0 0 182.0,116.8 Z" fill="#93c5fd" opacity="0">
+      <animate attributeName="opacity" from="0" to="1.00" dur="0.5s" begin="0.99s" fill="freeze"/>
+    </path>
+    <path d="M190.7,113.2 L179.4,71.3 A79.4,79.4 0 0 1 197.8,68.6 L199.0,112.0 A36,36 0 0 0 190.7,113.2 Z" fill="#8688c0" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.72" dur="0.5s" begin="1.03s" fill="freeze"/>
+    </path>
+    <text x="216.7" y="25.1" fill="#8f92a8" font-size="11" font-family="Inter,system-ui,sans-serif" text-anchor="middle">00</text>
+    <text x="326.9" y="168.7" fill="#8f92a8" font-size="11" font-family="Inter,system-ui,sans-serif" text-anchor="middle">06</text>
+    <text x="183.3" y="278.9" fill="#8f92a8" font-size="11" font-family="Inter,system-ui,sans-serif" text-anchor="middle">12</text>
+    <text x="73.1" y="135.3" fill="#8f92a8" font-size="11" font-family="Inter,system-ui,sans-serif" text-anchor="middle">18</text>
+    <line x1="48" y1="278" x2="352" y2="278" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+    <text x="67" y="320" fill="#e8e8ef" font-size="23" font-weight="600" text-anchor="middle" font-family="Inter,system-ui,sans-serif">251</text>
+    <text x="67" y="339" fill="#8f92a8" font-size="11" text-anchor="middle" font-family="Inter,system-ui,sans-serif">commits</text>
+    <text x="200" y="320" fill="#e8e8ef" font-size="23" font-weight="600" text-anchor="middle" font-family="Inter,system-ui,sans-serif">22:00</text>
+    <text x="200" y="339" fill="#8f92a8" font-size="11" text-anchor="middle" font-family="Inter,system-ui,sans-serif">hora pico</text>
+    <text x="333" y="320" fill="#e8e8ef" font-size="23" font-weight="600" text-anchor="middle" font-family="Inter,system-ui,sans-serif">28%</text>
+    <text x="333" y="339" fill="#8f92a8" font-size="11" text-anchor="middle" font-family="Inter,system-ui,sans-serif">nocturnos</text>
+  </g>
+</svg>
