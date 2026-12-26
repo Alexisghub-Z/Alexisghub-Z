@@ -17,21 +17,21 @@ const TZ_OFFSET = Number(process.env.TZ_OFFSET ?? -6); // CDMX = UTC-6
 const TEMAS = {
   claro: {
     fondo: "none",
-    trazo: "#dee2f2",
-    texto: "#14141c",
-    tenue: "rgba(20,20,36,0.42)",
-    barra: "#6366a8",
-    pico: "#4a80c4",
-    noche: "rgba(99,102,168,0.07)",
+    trazo: "#cfd9d4",
+    texto: "#050901",
+    tenue: "#5c6d64",
+    barra: "#3e686f",
+    pico: "#0d3039",
+    noche: "rgba(62,104,111,0.08)",
   },
   oscuro: {
     fondo: "none",
     trazo: "rgba(255,255,255,0.10)",
-    texto: "#e8e8ef",
-    tenue: "#8f92a8",
-    barra: "#8688c0",
-    pico: "#93c5fd",
-    noche: "rgba(134,136,192,0.09)",
+    texto: "#edf1ef",
+    tenue: "#9aaba2",
+    barra: "#788980",
+    pico: "#edf1ef",
+    noche: "rgba(62,104,111,0.22)",
   },
 };
 

@@ -1,14 +1,23 @@
-<sub>INGENIERÍA DE SOFTWARE</sub>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="img/portada-fija.webp" />
+  <img src="img/portada.webp" alt="Alexis Zarate. Hago el software con el que los negocios trabajan todos los días." width="100%" />
+</picture>
 
-<h1>Alexis Zárate</h1>
+Soy desarrollador web y hago el sistema completo: la página que ve el cliente, el panel que usa el equipo y el servidor que los sostiene. Trabajo desde **[Kiwi Code](https://landing-agencia-software.vercel.app)**, mi pequeña empresa de software, y estudio Ingeniería en Sistemas en el Tecnológico de Oaxaca.
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=4000&pause=1200&color=8688C0&width=520&lines=Construyo+el+software+que+escala+tu+negocio;Dise%C3%B1o%2C+arquitectura+y+desarrollo+a+medida;Disponible+para+proyectos" alt="Construyo el software que escala tu negocio" />
-</p>
+Busco empleo como desarrollador web y también tomo proyectos por encargo.
 
-Desarrollador full-stack en **[Kiwi Code](https://landing-agencia-software.vercel.app)**.
-Desde la arquitectura hasta el deploy: aplicaciones web, APIs y sistemas internos
-diseñados para escalar sin fricciones técnicas.
+<br/>
+
+<img src="img/podio.webp" alt="Tres hackatones, tres veces en el podio: primer lugar local, tercer lugar regional y segundo lugar nacional" width="100%" />
+
+En equipo, en las tres etapas del HackaTec:
+
+| Etapa | Lugar | Proyecto |
+| :-- | :-- | :-- |
+| Local | Primero | **BachesITO**: una foto y la IA estima qué tan grave es un bache |
+| Regional | Tercero | **SIT-CIIT**: monitoreo de trenes en tiempo real |
+| Nacional | Segundo | **Reto Volvo Buses**: un autobús que avisa antes de fallar |
 
 <br/>
 
@@ -16,28 +25,7 @@ diseñados para escalar sin fricciones técnicas.
 <tr>
 <td width="50%" valign="top">
 
-<sub>PRODUCTO</sub><br/>
-Aplicaciones web y sistemas internos<br/>
-que ordenan la operación de un negocio.
-
-</td>
-<td width="50%" valign="top">
-
-<sub>INFRAESTRUCTURA</sub><br/>
-Bases de datos, despliegue y redes,<br/>
-desde el código hasta producción.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<table>
-<tr>
-<td width="54%" valign="top">
-
-<sub>CUÁNDO PROGRAMO</sub>
+### Cuándo programo
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alexisghub-Z/Alexisghub-Z/output/reloj-dark.svg" />
@@ -45,38 +33,41 @@ desde el código hasta producción.
 </picture>
 
 </td>
-<td width="46%" valign="top">
+<td width="50%" valign="top">
 
-<sub>FRONTEND</sub><br/>
-<img src="https://img.shields.io/badge/Next.js-14141c?style=flat-square&logo=nextdotjs&logoColor=ffffff&labelColor=14141c" alt="Next.js" />
-<img src="https://img.shields.io/badge/React-14141c?style=flat-square&logo=react&logoColor=61DAFB&labelColor=14141c" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-14141c?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=14141c" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Tailwind-14141c?style=flat-square&logo=tailwindcss&logoColor=38BDF8&labelColor=14141c" alt="Tailwind" />
+### Con qué programo
 
-<sub>BACKEND</sub><br/>
-<img src="https://img.shields.io/badge/Node.js-14141c?style=flat-square&logo=nodedotjs&logoColor=5CFFA1&labelColor=14141c" alt="Node.js" />
-<img src="https://img.shields.io/badge/Python-14141c?style=flat-square&logo=python&logoColor=FFD343&labelColor=14141c" alt="Python" />
-<img src="https://img.shields.io/badge/Django-14141c?style=flat-square&logo=django&logoColor=44B78B&labelColor=14141c" alt="Django" />
-<img src="https://img.shields.io/badge/Java-14141c?style=flat-square&logo=openjdk&logoColor=F89820&labelColor=14141c" alt="Java" />
+**Lo que ve el cliente**<br/>
+<img src="https://img.shields.io/badge/Next.js-edf1ef?style=flat-square&logo=nextdotjs&logoColor=050901&labelColor=edf1ef" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-edf1ef?style=flat-square&logo=react&logoColor=0891b2&labelColor=edf1ef" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-edf1ef?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=edf1ef" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Tailwind-edf1ef?style=flat-square&logo=tailwindcss&logoColor=0ea5e9&labelColor=edf1ef" alt="Tailwind" />
+<img src="https://img.shields.io/badge/Expo-edf1ef?style=flat-square&logo=expo&logoColor=050901&labelColor=edf1ef" alt="Expo" />
 
-<sub>DATOS E INFRAESTRUCTURA</sub><br/>
-<img src="https://img.shields.io/badge/PostgreSQL-14141c?style=flat-square&logo=postgresql&logoColor=93C5FD&labelColor=14141c" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Prisma-14141c?style=flat-square&logo=prisma&logoColor=8688C0&labelColor=14141c" alt="Prisma" />
-<img src="https://img.shields.io/badge/Docker-14141c?style=flat-square&logo=docker&logoColor=2496ED&labelColor=14141c" alt="Docker" />
-<img src="https://img.shields.io/badge/Cisco-14141c?style=flat-square&logo=cisco&logoColor=1BA0D7&labelColor=14141c" alt="Cisco Packet Tracer" />
+**El servidor que lo sostiene**<br/>
+<img src="https://img.shields.io/badge/Node.js-edf1ef?style=flat-square&logo=nodedotjs&logoColor=3c873a&labelColor=edf1ef" alt="Node.js" />
+<img src="https://img.shields.io/badge/Python-edf1ef?style=flat-square&logo=python&logoColor=3776AB&labelColor=edf1ef" alt="Python" />
+<img src="https://img.shields.io/badge/Django-edf1ef?style=flat-square&logo=django&logoColor=0C4B33&labelColor=edf1ef" alt="Django" />
+<img src="https://img.shields.io/badge/Java-edf1ef?style=flat-square&logo=openjdk&logoColor=c2410c&labelColor=edf1ef" alt="Java" />
+
+**Datos e infraestructura**<br/>
+<img src="https://img.shields.io/badge/PostgreSQL-edf1ef?style=flat-square&logo=postgresql&logoColor=336791&labelColor=edf1ef" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Prisma-edf1ef?style=flat-square&logo=prisma&logoColor=2D3748&labelColor=edf1ef" alt="Prisma" />
+<img src="https://img.shields.io/badge/Redis-edf1ef?style=flat-square&logo=redis&logoColor=D82C20&labelColor=edf1ef" alt="Redis" />
+<img src="https://img.shields.io/badge/Docker-edf1ef?style=flat-square&logo=docker&logoColor=2496ED&labelColor=edf1ef" alt="Docker" />
+<img src="https://img.shields.io/badge/Cisco-edf1ef?style=flat-square&logo=cisco&logoColor=1BA0D7&labelColor=edf1ef" alt="Cisco" />
 
 </td>
 </tr>
 </table>
 
-<br/>
+### Contribuciones
 
-<sub>CONTRIBUCIONES</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alexisghub-Z/Alexisghub-Z/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Alexisghub-Z/Alexisghub-Z/output/github-snake.svg" alt="Contribuciones" width="100%" />
+</picture>
 
-<img src="https://raw.githubusercontent.com/Alexisghub-Z/Alexisghub-Z/output/github-snake-dark.svg" alt="Contribuciones" width="100%" />
+### ¿Tienes un proyecto o una vacante?
 
-<br/>
-
-<sub>HABLEMOS</sub>
-
-[alexiszarate260@gmail.com](mailto:alexiszarate260@gmail.com) &nbsp;·&nbsp; [kiwi code](https://landing-agencia-software.vercel.app) &nbsp;·&nbsp; [portafolio](https://site-web-ashy.vercel.app)
+[alexiszarate274@gmail.com](mailto:alexiszarate274@gmail.com) &nbsp; [Kiwi Code](https://landing-agencia-software.vercel.app) &nbsp; [Portafolio](https://site-web-ashy.vercel.app)
